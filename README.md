@@ -6,8 +6,7 @@ A full-stack web app where drivers post rides and riders search, request and boo
 Built by a 3-person Agile team over four two-week Scrum sprints for CPS714 (Software Project
 Management) at Toronto Metropolitan University, Fall 2026.
 
-**My role: Project Manager and backend developer** (booking and notification APIs, auth
-middleware, seat-count logic, MongoDB setup, integration testing).
+**My role: Product Owner and developer (product backlog and user stories for all 12 features, ride history page, acceptance criteria and reviews across four sprints).
 
 ## Features
 
